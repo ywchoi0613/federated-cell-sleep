@@ -1,0 +1,156 @@
+{
+  "models": {
+    "local": {
+      "rounds": 100,
+      "candidate": 0,
+      "hp": {},
+      "val_mae": 0.018809738492015927,
+      "selection": "ORIGINAL per-cell, per-seed validation-best epochs; shared replay length is only a ceiling"
+    },
+    "fedavg": {
+      "rounds": 99,
+      "candidate": 0,
+      "hp": {},
+      "val_mae": 0.01996825055270609,
+      "selection": "min seed-mean validation MAE over all 12 cells"
+    },
+    "grouped_fedavg": {
+      "rounds": 100,
+      "candidate": 0,
+      "hp": {},
+      "val_mae": 0.019107936307964646,
+      "selection": "min seed-mean validation MAE over all 12 cells"
+    },
+    "grouped_apfl": {
+      "rounds": 99,
+      "candidate": 0,
+      "hp": {
+        "alpha0": 0.25
+      },
+      "val_mae": 0.019087773374368098,
+      "selection": "min seed-mean validation MAE over all 12 cells"
+    },
+    "grouped_ditto": {
+      "rounds": 98,
+      "candidate": 2,
+      "hp": {
+        "lam": 1.0
+      },
+      "val_mae": 0.01913920137255909,
+      "selection": "min seed-mean validation MAE over all 12 cells"
+    },
+    "grouped_fedrep": {
+      "rounds": 100,
+      "candidate": 1,
+      "hp": {
+        "head_epochs": 3
+      },
+      "val_mae": 0.01889249289426414,
+      "selection": "min seed-mean validation MAE over all 12 cells"
+    },
+    "grouped_pfedme": {
+      "rounds": 98,
+      "candidate": 0,
+      "hp": {
+        "lam": 0.1
+      },
+      "val_mae": 0.023779670656426808,
+      "selection": "min seed-mean validation MAE over all 12 cells"
+    },
+    "fedavg_ft": {
+      "rounds": 99,
+      "hp": {},
+      "ft_epochs": 5,
+      "val_mae": 0.0191883145427165,
+      "parent": "fedavg",
+      "selection": "min seed-mean validation MAE over all 12 cells"
+    },
+    "grouped_fedavg_ft": {
+      "rounds": 100,
+      "hp": {},
+      "ft_epochs": 5,
+      "val_mae": 0.018833769081837017,
+      "parent": "grouped_fedavg",
+      "selection": "min seed-mean validation MAE over all 12 cells"
+    }
+  },
+  "own_points": {
+    "local": {
+      "theta": 0.3,
+      "rho": 0.9
+    },
+    "fedavg": {
+      "theta": 0.3,
+      "rho": 0.9
+    },
+    "fedavg_ft": {
+      "theta": 0.3,
+      "rho": 0.9
+    },
+    "grouped_fedavg": {
+      "theta": 0.3,
+      "rho": 0.9
+    },
+    "grouped_fedavg_ft": {
+      "theta": 0.3,
+      "rho": 0.9
+    },
+    "grouped_apfl": {
+      "theta": 0.3,
+      "rho": 0.9
+    },
+    "grouped_ditto": {
+      "theta": 0.3,
+      "rho": 0.9
+    },
+    "grouped_fedrep": {
+      "theta": 0.3,
+      "rho": 0.9
+    },
+    "grouped_pfedme": {
+      "theta": 0.3,
+      "rho": 0.9
+    }
+  },
+  "common_point": {
+    "theta": 0.24,
+    "rho": 0.9
+  },
+  "common_point_validation_feasible": {
+    "local": true,
+    "fedavg": true,
+    "fedavg_ft": true,
+    "grouped_fedavg": true,
+    "grouped_fedavg_ft": true,
+    "grouped_apfl": true,
+    "grouped_ditto": true,
+    "grouped_fedrep": true,
+    "grouped_pfedme": true
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "cells": [
+    2366,
+    7153,
+    7251,
+    148,
+    2531,
+    3138,
+    3237,
+    5418,
+    7346,
+    8644,
+    9037,
+    9299
+  ],
+  "capacity_C": 1932.4609375,
+  "config_digest": "08b75f59fa245c1aa425d7e64a0af72e8452f85a1277f03a4201f9f7b753ba35",
+  "quality_metric": "extra_unserved",
+  "quality_limit": 0.01,
+  "note": "No test predictions/metrics were computed before this selection was locked."
+}

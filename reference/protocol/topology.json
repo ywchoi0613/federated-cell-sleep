@@ -1,0 +1,193 @@
+{
+  "n_cells": 12,
+  "groups": {
+    "business": [
+      0,
+      1,
+      2
+    ],
+    "residential": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "cells": [
+    {
+      "cell": "RU0",
+      "axial": [
+        0,
+        0
+      ],
+      "group": "business",
+      "neighbors": [
+        "RU1",
+        "RU2",
+        "RU3",
+        "RU4",
+        "RU5",
+        "RU11"
+      ]
+    },
+    {
+      "cell": "RU1",
+      "axial": [
+        1,
+        0
+      ],
+      "group": "business",
+      "neighbors": [
+        "RU0",
+        "RU2",
+        "RU5",
+        "RU6",
+        "RU7",
+        "RU8"
+      ]
+    },
+    {
+      "cell": "RU2",
+      "axial": [
+        0,
+        1
+      ],
+      "group": "business",
+      "neighbors": [
+        "RU0",
+        "RU1",
+        "RU8",
+        "RU9",
+        "RU10",
+        "RU11"
+      ]
+    },
+    {
+      "cell": "RU3",
+      "axial": [
+        -1,
+        0
+      ],
+      "group": "residential",
+      "neighbors": [
+        "RU0",
+        "RU4",
+        "RU11"
+      ]
+    },
+    {
+      "cell": "RU4",
+      "axial": [
+        0,
+        -1
+      ],
+      "group": "residential",
+      "neighbors": [
+        "RU0",
+        "RU3",
+        "RU5"
+      ]
+    },
+    {
+      "cell": "RU5",
+      "axial": [
+        1,
+        -1
+      ],
+      "group": "residential",
+      "neighbors": [
+        "RU0",
+        "RU1",
+        "RU4",
+        "RU6"
+      ]
+    },
+    {
+      "cell": "RU6",
+      "axial": [
+        2,
+        -1
+      ],
+      "group": "residential",
+      "neighbors": [
+        "RU1",
+        "RU5",
+        "RU7"
+      ]
+    },
+    {
+      "cell": "RU7",
+      "axial": [
+        2,
+        0
+      ],
+      "group": "residential",
+      "neighbors": [
+        "RU1",
+        "RU6",
+        "RU8"
+      ]
+    },
+    {
+      "cell": "RU8",
+      "axial": [
+        1,
+        1
+      ],
+      "group": "residential",
+      "neighbors": [
+        "RU1",
+        "RU2",
+        "RU7",
+        "RU9"
+      ]
+    },
+    {
+      "cell": "RU9",
+      "axial": [
+        0,
+        2
+      ],
+      "group": "residential",
+      "neighbors": [
+        "RU2",
+        "RU8",
+        "RU10"
+      ]
+    },
+    {
+      "cell": "RU10",
+      "axial": [
+        -1,
+        2
+      ],
+      "group": "residential",
+      "neighbors": [
+        "RU2",
+        "RU9",
+        "RU11"
+      ]
+    },
+    {
+      "cell": "RU11",
+      "axial": [
+        -1,
+        1
+      ],
+      "group": "residential",
+      "neighbors": [
+        "RU0",
+        "RU2",
+        "RU3",
+        "RU10"
+      ]
+    }
+  ],
+  "maximum_on_off_combinations": 4096,
+  "note": "Logical hexagonal adjacency, not geographic Milan grid adjacency."
+}

@@ -1,0 +1,132 @@
+{
+  "cells": [
+    2366,
+    7153,
+    7251,
+    148,
+    2531,
+    3138,
+    3237,
+    5418,
+    7346,
+    8644,
+    9037,
+    9299
+  ],
+  "C": 1932.4609375,
+  "summary": [
+    {
+      "cell": "RU0",
+      "group": "business",
+      "square": 2366,
+      "peak_hour": 12,
+      "day_eve": 7.750903973720524,
+      "weekend_ratio": 0.13005420693696157,
+      "wd_max_pct": 100.0
+    },
+    {
+      "cell": "RU1",
+      "group": "business",
+      "square": 7153,
+      "peak_hour": 11,
+      "day_eve": 4.769670164251594,
+      "weekend_ratio": 0.17179135348089905,
+      "wd_max_pct": 91.71429347496513
+    },
+    {
+      "cell": "RU2",
+      "group": "business",
+      "square": 7251,
+      "peak_hour": 11,
+      "day_eve": 9.102030452854665,
+      "weekend_ratio": 0.09817560858645775,
+      "wd_max_pct": 56.648977431222335
+    },
+    {
+      "cell": "RU3",
+      "group": "residential",
+      "square": 148,
+      "peak_hour": 22,
+      "day_eve": 0.5882649421008229,
+      "weekend_ratio": 1.509709067603467,
+      "wd_max_pct": 35.57058680843323
+    },
+    {
+      "cell": "RU4",
+      "group": "residential",
+      "square": 2531,
+      "peak_hour": 20,
+      "day_eve": 0.5911348715518925,
+      "weekend_ratio": 1.59014130290147,
+      "wd_max_pct": 35.5016354278264
+    },
+    {
+      "cell": "RU5",
+      "group": "residential",
+      "square": 3138,
+      "peak_hour": 21,
+      "day_eve": 0.6169558793706661,
+      "weekend_ratio": 1.5227077925626722,
+      "wd_max_pct": 35.289926800549814
+    },
+    {
+      "cell": "RU6",
+      "group": "residential",
+      "square": 3237,
+      "peak_hour": 21,
+      "day_eve": 0.6721462632864191,
+      "weekend_ratio": 1.40232306643594,
+      "wd_max_pct": 35.662746230114614
+    },
+    {
+      "cell": "RU7",
+      "group": "residential",
+      "square": 5418,
+      "peak_hour": 21,
+      "day_eve": 0.6277876037877193,
+      "weekend_ratio": 1.278591793084464,
+      "wd_max_pct": 34.976014988579166
+    },
+    {
+      "cell": "RU8",
+      "group": "residential",
+      "square": 7346,
+      "peak_hour": 21,
+      "day_eve": 0.6103050574364222,
+      "weekend_ratio": 1.393889473286596,
+      "wd_max_pct": 35.919272781023224
+    },
+    {
+      "cell": "RU9",
+      "group": "residential",
+      "square": 8644,
+      "peak_hour": 21,
+      "day_eve": 0.5950037163701816,
+      "weekend_ratio": 1.6290510193883854,
+      "wd_max_pct": 35.18780889308888
+    },
+    {
+      "cell": "RU10",
+      "group": "residential",
+      "square": 9037,
+      "peak_hour": 19,
+      "day_eve": 0.6049165378417076,
+      "weekend_ratio": 1.4841257646361632,
+      "wd_max_pct": 35.88532296699076
+    },
+    {
+      "cell": "RU11",
+      "group": "residential",
+      "square": 9299,
+      "peak_hour": 20,
+      "day_eve": 0.6486328248952419,
+      "weekend_ratio": 1.6476343115210677,
+      "wd_max_pct": 35.12202540377191
+    }
+  ],
+  "max_pair_corr": 0.9327408982824271,
+  "n_business_candidates": 840,
+  "n_residential_candidates": 1469,
+  "selection_rule": "TRAIN only; strict original type/load-ratio rules; res pool enlarged to 200",
+  "topology_note": "Milan trace IDs mapped to a synthetic hexagonal topology; not geographic adjacency"
+}

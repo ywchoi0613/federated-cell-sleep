@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="430" viewBox="0 0 1160 430" role="img" aria-labelledby="title desc">
+<title id="title">Cell groups and weekday traffic patterns</title>
+<desc id="desc">Three central business cells share one model. Nine residential cells share another. The business group reaches 58.3 percent of capacity at 11 am and the residential group reaches 25.2 percent at 9 pm. Adjacency is simulated.</desc>
+<rect width="1160" height="430" fill="#f6f9fc" rx="12"/>
+<path d="M455 35V395" stroke="#cedae8" stroke-width="1.4"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30.00" y="46.00" fill="#142C42" font-size="25" font-weight="700" text-anchor="start">12 cells, two training groups</text>
+<text x="30.00" y="74.00" fill="#486076" font-size="17" font-weight="400" text-anchor="start">Hexagons sharing an edge are neighbors.</text>
+<text x="487.00" y="46.00" fill="#142C42" font-size="25" font-weight="700" text-anchor="start">Mean weekday load</text>
+<text x="487.00" y="74.00" fill="#486076" font-size="17" font-weight="400" text-anchor="start">Share of common capacity C across 20 training days</text>
+<polygon points="224.87,219.60 189.19,240.20 153.51,219.60 153.51,178.40 189.19,157.80 224.87,178.40" stroke="#f6f9fc" stroke-width="1" stroke-linejoin="round" fill="#2752B4"/>
+<text x="189.19" y="205.00" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">RU0</text>
+<polygon points="298.49,219.60 262.81,240.20 227.13,219.60 227.13,178.40 262.81,157.80 298.49,178.40" stroke="#f6f9fc" stroke-width="1" stroke-linejoin="round" fill="#2752B4"/>
+<text x="262.81" y="205.00" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">RU1</text>
+<polygon points="261.68,283.35 226.00,303.95 190.32,283.35 190.32,242.15 226.00,221.55 261.68,242.15" stroke="#f6f9fc" stroke-width="1" stroke-linejoin="round" fill="#2752B4"/>
+<text x="226.00" y="268.75" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">RU2</text>
+<polygon points="151.26,219.60 115.58,240.20 79.90,219.60 79.90,178.40 115.58,157.80 151.26,178.40" stroke="#f6f9fc" stroke-width="1" stroke-linejoin="round" fill="#BDE6DD"/>
+<text x="115.58" y="205.00" fill="#064e48" font-size="18" font-weight="700" text-anchor="middle">RU3</text>
+<polygon points="188.07,155.85 152.39,176.45 116.71,155.85 116.71,114.65 152.39,94.05 188.07,114.65" stroke="#f6f9fc" stroke-width="1" stroke-linejoin="round" fill="#BDE6DD"/>
+<text x="152.39" y="141.25" fill="#064e48" font-size="18" font-weight="700" text-anchor="middle">RU4</text>
+<polygon points="261.68,155.85 226.00,176.45 190.32,155.85 190.32,114.65 226.00,94.05 261.68,114.65" stroke="#f6f9fc" stroke-width="1" stroke-linejoin="round" fill="#BDE6DD"/>
+<text x="226.00" y="141.25" fill="#064e48" font-size="18" font-weight="700" text-anchor="middle">RU5</text>
+<polygon points="335.29,155.85 299.61,176.45 263.93,155.85 263.93,114.65 299.61,94.05 335.29,114.65" stroke="#f6f9fc" stroke-width="1" stroke-linejoin="round" fill="#BDE6DD"/>
+<text x="299.61" y="141.25" fill="#064e48" font-size="18" font-weight="700" text-anchor="middle">RU6</text>
+<polygon points="372.10,219.60 336.42,240.20 300.74,219.60 300.74,178.40 336.42,157.80 372.10,178.40" stroke="#f6f9fc" stroke-width="1" stroke-linejoin="round" fill="#BDE6DD"/>
+<text x="336.42" y="205.00" fill="#064e48" font-size="18" font-weight="700" text-anchor="middle">RU7</text>
+<polygon points="335.29,283.35 299.61,303.95 263.93,283.35 263.93,242.15 299.61,221.55 335.29,242.15" stroke="#f6f9fc" stroke-width="1" stroke-linejoin="round" fill="#BDE6DD"/>
+<text x="299.61" y="268.75" fill="#064e48" font-size="18" font-weight="700" text-anchor="middle">RU8</text>
+<polygon points="298.49,347.10 262.81,367.70 227.13,347.10 227.13,305.90 262.81,285.30 298.49,305.90" stroke="#f6f9fc" stroke-width="1" stroke-linejoin="round" fill="#BDE6DD"/>
+<text x="262.81" y="332.50" fill="#064e48" font-size="18" font-weight="700" text-anchor="middle">RU9</text>
+<polygon points="224.87,347.10 189.19,367.70 153.51,347.10 153.51,305.90 189.19,285.30 224.87,305.90" stroke="#f6f9fc" stroke-width="1" stroke-linejoin="round" fill="#BDE6DD"/>
+<text x="189.19" y="332.50" fill="#064e48" font-size="18" font-weight="700" text-anchor="middle">RU10</text>
+<polygon points="188.07,283.35 152.39,303.95 116.71,283.35 116.71,242.15 152.39,221.55 188.07,242.15" stroke="#f6f9fc" stroke-width="1" stroke-linejoin="round" fill="#BDE6DD"/>
+<text x="152.39" y="268.75" fill="#064e48" font-size="18" font-weight="700" text-anchor="middle">RU11</text>
+<rect x="42" y="381" width="17" height="17" rx="3" fill="#2752B4" stroke="#2752B4"/>
+<text x="68.00" y="396.00" fill="#142C42" font-size="17" font-weight="600" text-anchor="start">Business (3)</text>
+<rect x="217" y="381" width="17" height="17" rx="3" fill="#BDE6DD" stroke="#007464"/>
+<text x="243.00" y="396.00" fill="#142C42" font-size="17" font-weight="600" text-anchor="start">Residential (9)</text>
+<line x1="545.0" y1="348.0" x2="1112.0" y2="348.0" stroke="#d1deeb" stroke-width="1.3"/>
+<text x="531.00" y="354.00" fill="#486076" font-size="16" font-weight="400" text-anchor="end">0%</text>
+<line x1="545.0" y1="289.95" x2="1112.0" y2="289.95" stroke="#d1deeb" stroke-width="1.3"/>
+<text x="531.00" y="295.95" fill="#486076" font-size="16" font-weight="400" text-anchor="end">15%</text>
+<line x1="545.0" y1="231.89999999999998" x2="1112.0" y2="231.89999999999998" stroke="#d1deeb" stroke-width="1.3"/>
+<text x="531.00" y="237.90" fill="#486076" font-size="16" font-weight="400" text-anchor="end">30%</text>
+<line x1="545.0" y1="173.85" x2="1112.0" y2="173.85" stroke="#d1deeb" stroke-width="1.3"/>
+<text x="531.00" y="179.85" fill="#486076" font-size="16" font-weight="400" text-anchor="end">45%</text>
+<line x1="545.0" y1="115.79999999999998" x2="1112.0" y2="115.79999999999998" stroke="#d1deeb" stroke-width="1.3"/>
+<text x="531.00" y="121.80" fill="#486076" font-size="16" font-weight="400" text-anchor="end">60%</text>
+<text x="545.00" y="373.00" fill="#486076" font-size="16" font-weight="400" text-anchor="middle">00</text>
+<text x="643.61" y="373.00" fill="#486076" font-size="16" font-weight="400" text-anchor="middle">04</text>
+<text x="742.22" y="373.00" fill="#486076" font-size="16" font-weight="400" text-anchor="middle">08</text>
+<text x="840.83" y="373.00" fill="#486076" font-size="16" font-weight="400" text-anchor="middle">12</text>
+<text x="939.43" y="373.00" fill="#486076" font-size="16" font-weight="400" text-anchor="middle">16</text>
+<text x="1038.04" y="373.00" fill="#486076" font-size="16" font-weight="400" text-anchor="middle">20</text>
+<text x="1112.00" y="373.00" fill="#486076" font-size="16" font-weight="400" text-anchor="middle">23</text>
+<text x="828.50" y="406.00" fill="#486076" font-size="17" font-weight="500" text-anchor="middle">Hour of day in Milan</text>
+<polyline points="545.00,328.07 569.65,330.84 594.30,332.72 618.96,334.12 643.61,334.47 668.26,334.05 692.91,326.60 717.57,302.17 742.22,248.00 766.87,178.57 791.52,141.46 816.17,122.42 840.83,130.97 865.48,148.52 890.13,132.58 914.78,140.03 939.43,168.90 964.09,202.17 988.74,254.55 1013.39,286.96 1038.04,309.14 1062.70,317.63 1087.35,319.64 1112.00,322.10" stroke="#2752B4" fill="none" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="545.00" cy="328.07" r="3.4" fill="#2752B4"/>
+<circle cx="569.65" cy="330.84" r="3.4" fill="#2752B4"/>
+<circle cx="594.30" cy="332.72" r="3.4" fill="#2752B4"/>
+<circle cx="618.96" cy="334.12" r="3.4" fill="#2752B4"/>
+<circle cx="643.61" cy="334.47" r="3.4" fill="#2752B4"/>
+<circle cx="668.26" cy="334.05" r="3.4" fill="#2752B4"/>
+<circle cx="692.91" cy="326.60" r="3.4" fill="#2752B4"/>
+<circle cx="717.57" cy="302.17" r="3.4" fill="#2752B4"/>
+<circle cx="742.22" cy="248.00" r="3.4" fill="#2752B4"/>
+<circle cx="766.87" cy="178.57" r="3.4" fill="#2752B4"/>
+<circle cx="791.52" cy="141.46" r="3.4" fill="#2752B4"/>
+<circle cx="816.17" cy="122.42" r="3.4" fill="#2752B4"/>
+<circle cx="840.83" cy="130.97" r="3.4" fill="#2752B4"/>
+<circle cx="865.48" cy="148.52" r="3.4" fill="#2752B4"/>
+<circle cx="890.13" cy="132.58" r="3.4" fill="#2752B4"/>
+<circle cx="914.78" cy="140.03" r="3.4" fill="#2752B4"/>
+<circle cx="939.43" cy="168.90" r="3.4" fill="#2752B4"/>
+<circle cx="964.09" cy="202.17" r="3.4" fill="#2752B4"/>
+<circle cx="988.74" cy="254.55" r="3.4" fill="#2752B4"/>
+<circle cx="1013.39" cy="286.96" r="3.4" fill="#2752B4"/>
+<circle cx="1038.04" cy="309.14" r="3.4" fill="#2752B4"/>
+<circle cx="1062.70" cy="317.63" r="3.4" fill="#2752B4"/>
+<circle cx="1087.35" cy="319.64" r="3.4" fill="#2752B4"/>
+<circle cx="1112.00" cy="322.10" r="3.4" fill="#2752B4"/>
+<circle cx="816.17" cy="122.42" r="7.5" fill="#2752B4" stroke="white" stroke-width="2.5"/>
+<text x="963.00" y="114.00" fill="#2752B4" font-size="18" font-weight="700" text-anchor="start">Business</text>
+<text x="963.00" y="136.00" fill="#2752B4" font-size="17" font-weight="400" text-anchor="start">58.3% at 11:00</text>
+<polyline points="545.00,279.77 569.65,290.00 594.30,296.59 618.96,301.73 643.61,304.19 668.26,304.28 692.91,296.53 717.57,277.52 742.22,280.08 766.87,291.36 791.52,296.25 816.17,297.47 840.83,294.92 865.48,288.71 890.13,285.89 914.78,283.83 939.43,281.16 964.09,275.50 988.74,266.00 1013.39,257.96 1038.04,253.72 1062.70,250.59 1087.35,257.47 1112.00,267.17" stroke="#007464" fill="none" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="545.00" cy="279.77" r="3.4" fill="#007464"/>
+<circle cx="569.65" cy="290.00" r="3.4" fill="#007464"/>
+<circle cx="594.30" cy="296.59" r="3.4" fill="#007464"/>
+<circle cx="618.96" cy="301.73" r="3.4" fill="#007464"/>
+<circle cx="643.61" cy="304.19" r="3.4" fill="#007464"/>
+<circle cx="668.26" cy="304.28" r="3.4" fill="#007464"/>
+<circle cx="692.91" cy="296.53" r="3.4" fill="#007464"/>
+<circle cx="717.57" cy="277.52" r="3.4" fill="#007464"/>
+<circle cx="742.22" cy="280.08" r="3.4" fill="#007464"/>
+<circle cx="766.87" cy="291.36" r="3.4" fill="#007464"/>
+<circle cx="791.52" cy="296.25" r="3.4" fill="#007464"/>
+<circle cx="816.17" cy="297.47" r="3.4" fill="#007464"/>
+<circle cx="840.83" cy="294.92" r="3.4" fill="#007464"/>
+<circle cx="865.48" cy="288.71" r="3.4" fill="#007464"/>
+<circle cx="890.13" cy="285.89" r="3.4" fill="#007464"/>
+<circle cx="914.78" cy="283.83" r="3.4" fill="#007464"/>
+<circle cx="939.43" cy="281.16" r="3.4" fill="#007464"/>
+<circle cx="964.09" cy="275.50" r="3.4" fill="#007464"/>
+<circle cx="988.74" cy="266.00" r="3.4" fill="#007464"/>
+<circle cx="1013.39" cy="257.96" r="3.4" fill="#007464"/>
+<circle cx="1038.04" cy="253.72" r="3.4" fill="#007464"/>
+<circle cx="1062.70" cy="250.59" r="3.4" fill="#007464"/>
+<circle cx="1087.35" cy="257.47" r="3.4" fill="#007464"/>
+<circle cx="1112.00" cy="267.17" r="3.4" fill="#007464"/>
+<circle cx="1062.70" cy="250.59" r="7.5" fill="#007464" stroke="white" stroke-width="2.5"/>
+<text x="1104.00" y="207.00" fill="#007464" font-size="18" font-weight="700" text-anchor="end">Residential</text>
+<text x="1104.00" y="229.00" fill="#007464" font-size="17" font-weight="400" text-anchor="end">25.2% at 21:00</text>
+</g></svg>

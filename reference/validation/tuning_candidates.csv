@@ -1,0 +1,16 @@
+method,candidate,rounds,val_mae_pct,hp
+local,0,100,1.8809738492015928,{}
+fedavg,0,99,1.9968250552706088,{}
+grouped_fedavg,0,100,1.9107936307964646,{}
+grouped_apfl,0,99,1.9087773374368098,{'alpha0': 0.25}
+grouped_apfl,1,100,1.9301417230367806,{'alpha0': 0.5}
+grouped_apfl,2,98,1.9497909640316402,{'alpha0': 0.75}
+grouped_ditto,0,89,1.9598215492012794,{'lam': 0.01}
+grouped_ditto,1,98,1.9229435990168096,{'lam': 0.1}
+grouped_ditto,2,98,1.913920137255909,{'lam': 1.0}
+grouped_fedrep,0,100,1.907203893510812,{'head_epochs': 1}
+grouped_fedrep,1,100,1.889249289426414,{'head_epochs': 3}
+grouped_fedrep,2,87,1.9009863141318226,{'head_epochs': 5}
+grouped_pfedme,0,98,2.377967065642681,{'lam': 0.1}
+grouped_pfedme,1,90,2.5916064431934105,{'lam': 1.0}
+grouped_pfedme,2,49,3.9547137299302384,{'lam': 10.0}

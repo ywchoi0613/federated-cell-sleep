@@ -1,0 +1,19 @@
+{
+  "samples_per_cell": {
+    "train": 408,
+    "val": 120,
+    "test": 240
+  },
+  "missing_hour_indices": [],
+  "capacity_C": 1932.4609375,
+  "source": "existing hourly cache",
+  "weekdays_only": true,
+  "lags": [
+    72,
+    48,
+    24,
+    3,
+    2,
+    1
+  ]
+}

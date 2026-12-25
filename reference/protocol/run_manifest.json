@@ -1,0 +1,34 @@
+{
+  "config_digest": "08b75f59fa245c1aa425d7e64a0af72e8452f85a1277f03a4201f9f7b753ba35",
+  "source_hashes": {
+    "flsim/coord.py": "c8489b3601f1659e52ba8b02de9e882a725212a790a440c0a6e036876c3ec676",
+    "flsim/data.py": "d15f2a459f827cf0465eefdd2d29cbf93a1bbb924e272d1dda7a812b66ddca48",
+    "flsim/model.py": "a3940a5cdca6bc1d0e31b096828e4348870e8704f0c7d042694f34c35641052d",
+    "flsim/pfl.py": "1267e5a75d8760f49c652e03ebeb9db8d2c2e6264ee1cf83ca67db563feca9fa",
+    "flsim/train.py": "d8d2fe5ee24ac485bcb79ff90a29ae2ac83af7b239daedd51986e5dfd25bedcb",
+    "flsim12/__init__.py": "91d83ee0b9bcd3d4a7b304b3088e3c86c44d3018b3cafd0ee129fecf9529b500",
+    "flsim12/common.py": "7a1bf07de3d873dd40cbfd0090a08d069008f427f76849dd4862c65580f78ade",
+    "flsim12/data12.py": "66e40885788ffcb139d7822b8aa74b29f511db2ee4f56377feda1ab51cf4ffa7",
+    "flsim12/evaluation.py": "b96956bd856e1514904a16c68e89aef51b5178f28e1ee2d2206b421c8cffd525",
+    "flsim12/run.py": "44e4c6527815880d31b5170119a41140983671d0248adae8efbb74acdbb6fa17",
+    "flsim12/selftest.py": "f30a333d8d93afc20382c9a70b10d8ed2ce82f581e8042c714ba484b3db5c8cb",
+    "flsim12/topology.py": "8ab28a7863b8d856d45c96bc0dfb40ed40ccab289ae1d3aef6aaa05821d16e9e",
+    "flsim12/training.py": "6543663cd17b729d596c911fc6704bcdcf077b6c37d094c2c5bee87a451052ae"
+  },
+  "initial_input": {
+    "mode": "cache",
+    "sha256": "df7ef5a9067b33845cec65b5b5987063d0ab0191682fa0d7db6aabdcd741a53a",
+    "size": 37707761
+  },
+  "python": "3.8.10",
+  "created_at": "2026-11-09T13:53:35.034975+09:00",
+  "smoke_test": false,
+  "experiment_id": "eb49bccfe89d44f1",
+  "torch_version": "2.4.1+cpu",
+  "numpy_version": "1.24.4",
+  "effective_input": {
+    "mode": "cache",
+    "sha256": "df7ef5a9067b33845cec65b5b5987063d0ab0191682fa0d7db6aabdcd741a53a",
+    "size": 37707761
+  }
+}

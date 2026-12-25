@@ -1,0 +1,59 @@
+{
+  "local": {
+    "rounds": 100,
+    "candidate": 0,
+    "hp": {},
+    "val_mae": 0.018809738492015927,
+    "selection": "ORIGINAL per-cell, per-seed validation-best epochs; shared replay length is only a ceiling"
+  },
+  "fedavg": {
+    "rounds": 99,
+    "candidate": 0,
+    "hp": {},
+    "val_mae": 0.01996825055270609,
+    "selection": "min seed-mean validation MAE over all 12 cells"
+  },
+  "grouped_fedavg": {
+    "rounds": 100,
+    "candidate": 0,
+    "hp": {},
+    "val_mae": 0.019107936307964646,
+    "selection": "min seed-mean validation MAE over all 12 cells"
+  },
+  "grouped_apfl": {
+    "rounds": 99,
+    "candidate": 0,
+    "hp": {
+      "alpha0": 0.25
+    },
+    "val_mae": 0.019087773374368098,
+    "selection": "min seed-mean validation MAE over all 12 cells"
+  },
+  "grouped_ditto": {
+    "rounds": 98,
+    "candidate": 2,
+    "hp": {
+      "lam": 1.0
+    },
+    "val_mae": 0.01913920137255909,
+    "selection": "min seed-mean validation MAE over all 12 cells"
+  },
+  "grouped_fedrep": {
+    "rounds": 100,
+    "candidate": 1,
+    "hp": {
+      "head_epochs": 3
+    },
+    "val_mae": 0.01889249289426414,
+    "selection": "min seed-mean validation MAE over all 12 cells"
+  },
+  "grouped_pfedme": {
+    "rounds": 98,
+    "candidate": 0,
+    "hp": {
+      "lam": 0.1
+    },
+    "val_mae": 0.023779670656426808,
+    "selection": "min seed-mean validation MAE over all 12 cells"
+  }
+}
